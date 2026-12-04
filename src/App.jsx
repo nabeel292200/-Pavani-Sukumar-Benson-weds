@@ -19,6 +19,8 @@ const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
 const source = (name) => (data.media[name] ? safeURL(data.media[name]) : '')
 const date = new Date(data.wedding.dateISO)
 const validDate = !Number.isNaN(date.getTime())
+const receptionDate = new Date(data.reception?.dateISO)
+const validReception = !Number.isNaN(receptionDate.getTime())
 
 const initialEntrance = {
   leaving: false,
@@ -265,15 +267,27 @@ export default function App() {
         <Countdown data={data} />
         <Schedule data={data} />
         <Venue
-          data={data}
+          venue={data.venue}
+          id="venue"
           calendarDisabled={!validDate}
           onCalendar={() => {
             downloadCalendar(data, date)
             notify('Your calendar invitation has been downloaded.')
           }}
         />
+        {data.reception ? (
+          <Venue
+            venue={data.reception}
+            id="reception"
+            calendarDisabled={!validReception}
+            onCalendar={() => {
+              downloadCalendar(data, receptionDate, data.reception, data.reception.endISO)
+              notify('Your calendar invitation has been downloaded.')
+            }}
+          />
+        ) : null}
         <Etiquette data={data} />
-        <Rsvp data={data} />
+        {data.rsvp?.enabled !== false ? <Rsvp data={data} /> : null}
         <Closing data={data} onReopen={reopen} />
       </main>
       <div className="media-controls" id="media-controls" hidden={controlsHidden}>

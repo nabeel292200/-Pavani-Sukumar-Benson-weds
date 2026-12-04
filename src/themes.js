@@ -5,9 +5,9 @@ export const INVITATION_THEMES = {
     "palette": "pale blush, dusky plum, antique rose gold, warm ivory",
     "flower": "lush white and blush magnolia blossoms with dark plum leaves",
     "scene": "an exquisite private lakeside loggia with softly scalloped rose-stone arches, translucent blush silk curtains, a hazy lake and distant gardens, early rose-gold dawn",
-    "paper": "#f7ede9",
-    "ink": "#492738",
-    "accent": "#682e49"
+    "paper": "#f6e2dd",
+    "ink": "#4a1a2b",
+    "accent": "#7a1f3d"
   },
   "petrol-dahlia": {
     "slug": "petrol-dahlia",

@@ -22,25 +22,25 @@ const icsEscape = (value) =>
   String(value).replace(/\\/g, '\\\\').replace(/\r?\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\;')
 const stamp = (value) => value.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '')
 
-export function downloadCalendar(data, date) {
-  const configuredEnd = new Date(data.wedding.endISO)
+export function downloadCalendar(data, date, venue = data.venue, endISO = data.wedding.endISO) {
+  const configuredEnd = new Date(endISO)
   const end =
     Number.isFinite(configuredEnd.getTime()) && configuredEnd > date
       ? configuredEnd
       : new Date(date.getTime() + 6 * 3600000)
   const lines = [
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Zetron Tech//Wedding//EN', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
-    `UID:${icsEscape(data.theme)}-${date.getTime()}@zetron.tech`,
+    `UID:${icsEscape(data.theme)}-${venue.eventName || 'wedding'}-${date.getTime()}@zetron.tech`,
     `DTSTAMP:${stamp(new Date())}`, `DTSTART:${stamp(date)}`, `DTEND:${stamp(end)}`,
-    `SUMMARY:${icsEscape(data.couple.first + ' & ' + data.couple.second + ' wedding')}`,
-    `LOCATION:${icsEscape(data.venue.name + ', ' + data.venue.address)}`,
+    `SUMMARY:${icsEscape(data.couple.first + ' & ' + data.couple.second + ' ' + (venue.eventName || 'wedding'))}`,
+    `LOCATION:${icsEscape(venue.name + ', ' + venue.address)}`,
     `DESCRIPTION:${icsEscape(data.wedding.invitationNote)}`,
     'END:VEVENT', 'END:VCALENDAR',
   ]
   const url = URL.createObjectURL(new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' }))
   const a = document.createElement('a')
   a.href = url
-  a.download = `${data.theme}-wedding.ics`
+  a.download = `${data.theme}-${venue.eventName || 'wedding'}.ics`
   a.click()
   setTimeout(() => URL.revokeObjectURL(url), 1000)
 }
