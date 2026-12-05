@@ -5,7 +5,7 @@ export const WEDDING_DATA = {
   "couple": {
     "first": "Sukumar Benson",
     "second": "Pavani",
-    "heroNote": "Our families together",
+    "heroNote": "Our families together with love invite you to the Wedding",
     "subtitle": "Two hearts, one promise"
   },
   "wedding": {
