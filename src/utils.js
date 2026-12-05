@@ -34,7 +34,7 @@ export function downloadCalendar(data, date, venue = data.venue, endISO = data.w
     `DTSTAMP:${stamp(new Date())}`, `DTSTART:${stamp(date)}`, `DTEND:${stamp(end)}`,
     `SUMMARY:${icsEscape(data.couple.first + ' & ' + data.couple.second + ' ' + (venue.eventName || 'wedding'))}`,
     `LOCATION:${icsEscape(venue.name + ', ' + venue.address)}`,
-    `DESCRIPTION:${icsEscape(data.wedding.invitationNote)}`,
+    `DESCRIPTION:${icsEscape(data.wedding.inviteLine)}`,
     'END:VEVENT', 'END:VCALENDAR',
   ]
   const url = URL.createObjectURL(new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' }))

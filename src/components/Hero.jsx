@@ -14,9 +14,8 @@ export default function Hero({ data, theme, heroRef, heroHidden }) {
       <video className="hero-video" id="hero-video" ref={heroRef} muted loop playsInline preload="none" hidden={heroHidden} />
       <div className="hero-copy">
         <p className="occasion">The wedding of</p>
-        <p className="date">{data.wedding.dateLabel}</p>
         <h1 className="names" id="names" tabIndex={-1}>
-          <span>{first}</span><i>&amp;</i><span>{second}</span>
+          <span className="names-long">{first}</span><i>&amp;</i><span>{second}</span>
         </h1>
         <p className="hero-note">{heroNote}</p>
         <a className="hero-link" href="#our-invitation">With love, you are invited</a>

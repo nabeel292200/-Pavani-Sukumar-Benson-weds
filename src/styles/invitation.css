@@ -111,3 +111,19 @@ body{font-size:20px;line-height:1.65}.names{font-size:clamp(64px,15vw,88px);line
 .hero-copy .hero-link{margin-top:16px;font-size:11px;letter-spacing:.12em;text-shadow:0 1px 8px var(--paper)}
 
 .zt-credit{display:flex;align-items:center;justify-content:center;gap:9px;width:fit-content;margin:38px auto 0;padding:8px 4px;font:500 11px/1 "Cormorant Garamond",serif;letter-spacing:.22em;text-transform:uppercase;color:var(--closing-line);text-decoration:none;opacity:.85;transition:opacity .25s ease}.zt-credit:hover,.zt-credit:focus-visible{opacity:1}.zt-credit svg{width:15px;height:15px;flex:none}.zt-credit strong{font-weight:600;color:var(--ink);letter-spacing:.2em}.zt-credit:hover strong{text-decoration:underline;text-underline-offset:4px}
+/* Client revisions */
+.open-caption,.open-caption:active{background:none;border:0;box-shadow:none;padding:10px 18px;color:#fff;font:500 17px/1.4 "Cormorant Garamond",serif;letter-spacing:.32em;text-transform:uppercase;text-shadow:0 1px 3px #0009,0 0 18px #0007;animation:tap-pulse 2.4s ease-in-out infinite}
+@keyframes tap-pulse{0%,100%{opacity:.75}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.open-caption{animation:none}}
+.hero-copy .occasion{margin-bottom:22px}
+.names span{font-size:clamp(40px,11vw,62px)}.names .names-long{white-space:nowrap}
+.intro .intro-lead{font:400 clamp(26px,6.5vw,32px)/1.3 Parisienne,cursive;color:var(--accent);margin:-14px 0 0}
+.intro .intro-blessing{font-style:italic;margin:0 0 14px}
+.intro-couple{margin:26px 0}
+.intro-couple p{margin:0}
+.intro .intro-name{font:400 clamp(34px,8.5vw,42px)/1.25 Parisienne,cursive;color:var(--accent)}
+.intro .intro-parents{font-size:17px;line-height:1.45;max-width:300px;margin:4px auto 0}
+.intro .intro-and{font-style:italic;font-size:18px;margin:12px 0 8px}
+.closing-names span{display:block}.closing-names i{display:block;margin:.1em 0}
+.closing-names span:first-child{white-space:nowrap;font-size:.88em}
+.etiquette{min-height:460px;padding-top:80px}

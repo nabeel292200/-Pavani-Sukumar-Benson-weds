@@ -19,7 +19,7 @@ export default function Venue({ venue, id = 'venue', decor = 4, onCalendar, cale
           <button className="action secondary" id={`${id}-calendar`} disabled={calendarDisabled} onClick={onCalendar}>Add to calendar</button>
         </div>
       </div>
-      <p className="travel-note">{venue.note}</p>
+      {venue.note ? <p className="travel-note">{venue.note}</p> : null}
       <Decor index={decor} />
     </section>
   )
