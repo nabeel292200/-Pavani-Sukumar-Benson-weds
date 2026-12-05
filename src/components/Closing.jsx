@@ -18,12 +18,11 @@ export default function Closing({ data, onReopen }) {
           decoding="async"
         />
         <div className="closing-copy reveal">
-          <p className="closing-eyebrow">The beginning of our forever</p>
           <h2 className="closing-title" id="closing-title">With all<br /><em>our love</em></h2>
           <div className="closing-rule" aria-hidden="true"></div>
           <p className="closing-names"><span>{first}</span><i>&amp;</i><span>{second}</span></p>
           <p className="closing-date">{data.wedding.dateLabel}</p>
-          <p className="closing-note">The day will be beautiful.<br />Even more so with you.</p>
+          <p className="closing-note">Two lives, one love,<br />held together by grace.</p>
           <a className="closing-rsvp" href={data.rsvp?.enabled !== false ? '#rsvp-title' : '#venue-title'}>Join our celebration <span aria-hidden="true">↗</span></a>
         </div>
         <p className="closing-caption">A little moment. A lifetime of love.</p>

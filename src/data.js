@@ -53,7 +53,7 @@ export const WEDDING_DATA = {
     "note": "We look forward to celebrating with you."
   },
   "details": {
-    "giftPreference": "Your presence and blessings are our greatest gift."
+    "giftPreference": "Your presence and prayers will be a cherished blessing as they begin their journey together."
   },
   // RSVP is switched off for this invitation; set "enabled" to true and add the host's email to show it.
   "rsvp": {
