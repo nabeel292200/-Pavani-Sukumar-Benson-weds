@@ -18,7 +18,6 @@ export default function Hero({ data, theme, heroRef, heroHidden }) {
           <span className="names-long">{first}</span><i>&amp;</i><span>{second}</span>
         </h1>
         <p className="hero-note">{heroNote}</p>
-        <a className="hero-link" href="#our-invitation">With love, you are invited</a>
       </div>
       <Decor index={0} eager />
     </section>
