@@ -24,7 +24,7 @@ export default function Countdown({ data }) {
 
   return (
     <section className="paper-section countdown-section torn motion-scene" aria-labelledby="countdown-title">
-      <h2 className="script" id="countdown-title">{begun ? 'Our celebration has begun' : 'Until we say “I do”'}</h2>
+      <h2 className="script" id="countdown-title">{begun ? 'Our celebration has begun' : 'Until they say “I do”'}</h2>
       <div className="countdown" id="countdown" role="timer" aria-label="Time until the wedding" hidden={!validDate}>
         {[['days', 'Days'], ['hours', 'Hours'], ['minutes', 'Minutes'], ['seconds', 'Seconds']].map(([key, label]) => (
           <div key={key}>

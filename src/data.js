@@ -5,13 +5,13 @@ export const WEDDING_DATA = {
   "couple": {
     "first": "Sukumar Benson",
     "second": "Pavani",
-    "heroNote": "Together with our families",
+    "heroNote": "Our families together",
     "subtitle": "Two hearts, one promise"
   },
   "wedding": {
     "dateLabel": "29 · 12 · 2026",
     "longDate": "Tuesday, 29 December 2026",
-    "dateISO": "2026-12-29T17:00:00+05:30",
+    "dateISO": "2026-12-29T17:30:00+05:30",
     "endISO": "2026-12-29T19:00:00+05:30",
     "salutation": "A new chapter begins",
     "blessing": "By His grace, in His perfect time",
@@ -24,7 +24,7 @@ export const WEDDING_DATA = {
   "schedule": [
     {
       "title": "Holy matrimony",
-      "time": "5 PM"
+      "time": "5:30 PM"
     },
     {
       "title": "Reception",
@@ -32,12 +32,12 @@ export const WEDDING_DATA = {
     }
   ],
   "venue": {
-    "title": "Where we say “I do”",
+    "title": "Where they say “I do”",
     "eventName": "wedding",
     "name": "CSI Centenary Wesley Church, Ramkote",
     "address": "Tilak Road, Ramkote, Hyderabad",
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CSI+Centenary+Wesley+Church%2C+Tilak+Road%2C+Ramkote%2C+Hyderabad",
-    "timeLabel": "Tuesday, 29 December · 5 PM",
+    "timeLabel": "Tuesday, 29 December · 5:30 PM",
     "sceneCaption": "A little glimpse of our celebration’s spirit"
   },
   "reception": {
